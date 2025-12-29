@@ -1,0 +1,19 @@
+.base-node {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  min-width: 180px;
+  font-family: sans-serif;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.node-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.node-content {
+  font-size: 14px;
+}
